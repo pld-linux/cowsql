@@ -4,13 +4,13 @@
 #
 Summary:	Embeddable, replicated and fault tolerant SQL engine
 Name:		cowsql
-Version:	1.15.9
+Version:	1.15.10
 Release:	1
 License:	LGPL v3
 Group:		Libraries
 #Source0Download: https://github.com/cowsql/cowsql/releases
 Source0:	https://github.com/cowsql/cowsql/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	cf46c3e372eaa2e06addb95ece4a9bd5
+# Source0-md5:	aabef939c733bfb3f070b5de542cceb5
 Patch0:		cast.patch
 URL:		https://github.com/cowsql/cowsql
 BuildRequires:	autoconf >= 2.60
